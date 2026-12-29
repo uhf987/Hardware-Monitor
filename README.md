@@ -1,4 +1,4 @@
-# UHF Hardware Monitor
+# Hardware Monitor
 
 Windows için küçük, şeffaf sistem monitörü. Ekranın **sağ alt köşesinde, saatin hemen üstünde** durur; arka planı yoktur, yarı saydamdır ve **tıklanamaz** (fare tıklamaları altındaki pencereye geçer). NVIDIA'nın FPS göstergesi gibi masaüstünde görünür ama kalabalık yaratmaz.
 
